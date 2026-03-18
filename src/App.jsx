@@ -24,6 +24,10 @@ import vite from './assets/vite.png';
 import portofolio from './assets/portofolio.png';
 import himsi from './assets/Logo-himsi.mp4';
 import pbak from './assets/Logo-PBAK.mp4';
+import git from './assets/git.png';
+import nextjs from './assets/nextjs.png';
+import supabase from './assets/supabase.webp';
+import TerusanMuara from './assets/desaTerusanMuara.png';
 
 const detailedSkills = {
   technical: [
@@ -32,9 +36,12 @@ const detailedSkills = {
     { name: 'Javascript', level: 'Intermediate', logo: js },
     { name: 'PHP', level: 'Intermediate', logo: php },
     { name: 'Laravel', level: 'Intermediate', logo: laravel },
+    { name: 'Next.js', level: 'Beginner', logo: nextjs },
     { name: 'React.js', level: 'Beginner', logo: react },
     { name: 'Tailwind', level: 'Beginner', logo: tailwind },
     { name: 'MySQL', level: 'Intermediate', logo: sql },
+    { name: 'Supabase', level: 'Intermediate', logo: supabase },
+    { name: 'Git', level: 'Intermediate', logo: git },
     { name: 'Vite', level: 'Beginner', logo: vite },
   ],
   creative: [
@@ -71,7 +78,17 @@ function App() {
         fullDescription: "Website yang dirancang untuk showcase profil, pengalaman dan juga keahlian dengan UI yang simpel dan menarik.",
         tech: ["React", "Tailwind CSS", "Vite"],
         imageUrl: portofolio,
-        demoUrl: "https://github.com/zaki-ramadhan" // Ganti link aslinya
+        demoUrl: "#" // Ganti link aslinya
+      },
+      {
+        id: 3,
+        tag: "Website",
+        title: "Web Desa Terusan Muara",
+        description: "Website Desa Terusan Muara sebagai sistem informasi publik dan profil desa dan fitur dashboard admin untuk mengelola website",
+        fullDescription: "Website yang berfungsi sebagai portal informasi yang menampilkan profil, struktur organisasi, berita kegiatan, potensi desa serta kebutuhan surat menyurat. Web ini juga menyediakan dashboard yang hanya bisa diakses admin desa untuk kebutuhan web agar tetap update kedepannya.",
+        tech: ["Next.js", "Tailwind CSS", "Supabase"],
+        imageUrl: TerusanMuara,
+        demoUrl: "https://web-terusan-muara.vercel.app/" // Ganti link aslinya
       },
       // Tambah proyek web lain di sini
     ],
@@ -179,10 +196,10 @@ function App() {
             </div>
             <div className="space-y-6">
               <p className="text-gray-300 text-lg leading-relaxed text-justify">
-                Hi, saya <span className="text-p3-blue-bright font-bold">Muhamad Zaki Ramadhan</span> seorang mahasiswa sistem informasi sejak tahun 2023 yang tertarik pada web development front-end maupun back-end. Saya berfokus dalam menciptakan sistem yang useable namun tidak melupakan penampilan yang menarik dan responsif.
+                Hi, saya <span className="text-p3-blue-bright font-bold">Muhamad Zaki Ramadhan</span> seorang mahasiswa sistem informasi sejak tahun 2023 yang tertarik pada web development front-end maupun back-end. Saya percaya bahwa teknologi harus memiliki fungsionalitas sekaligus estetis.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed text-justify">
-                Saya juga memiliki kemampuan dalam bidang editing khususnya video editing dan creative editing yang mengutamakan keunikan dan style dalam effect dan compositing.
+                Selain mahir dalam membangun struktur web, saya memiliki pengalaman di bidang Video Editing dan Motion Graphics. Kombinasi kemampuan teknis dan desain ini memungkinkan saya untuk membangun produk digital yang tidak hanya kuat di sisi backend, tetapi juga menarik di sisi visual.
               </p>
               {/* Section Skills di bawah paragraf About */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-8">
